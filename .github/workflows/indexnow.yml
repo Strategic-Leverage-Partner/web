@@ -1,0 +1,28 @@
+# Avisa a Bing, Yandex, Seznam, Naver y demás buscadores IndexNow cada vez que se publica un cambio.
+# (DuckDuckGo, Yahoo y Ecosia usan el índice de Bing.)
+name: IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Enviar URLs cambiadas a IndexNow
+        run: |
+          KEY=$(ls *.txt | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          BASE=https://www.strategicleverage.partners
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g')
+          else
+            URLS=$(git diff --name-only HEAD~1 HEAD | grep 'index.html$' | grep -v -e '^lp/' -e '^campana/' | sed "s#index.html##; s#^#$BASE/#")
+          fi
+          [ -z "$URLS" ] && { echo "Sin páginas nuevas"; exit 0; }
+          sleep 90   # deja que GitHub Pages publique primero
+          JSON=$(printf '%s\n' $URLS | python3 -c "import sys,json;print(json.dumps({'host':'www.strategicleverage.partners','key':'$KEY','keyLocation':'$BASE/$KEY.txt','urlList':[l.strip() for l in sys.stdin if l.strip()]}))")
+          echo "$JSON"
+          curl -s -o /dev/null -w "IndexNow HTTP %{http_code}\n" -H 'Content-Type: application/json; charset=utf-8' -d "$JSON" https://api.indexnow.org/indexnow
