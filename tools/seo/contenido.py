@@ -230,6 +230,36 @@ dict(
 
 NOTICIAS = [
 dict(
+ slug="decimo-cuarto-sueldo-2027-valor-fechas-calculo",
+ date="2026-12-30", fecha="30 de diciembre de 2026",
+ k="Nómina · Décimo cuarto",
+ title="Décimo cuarto sueldo 2027: USD 500, fechas de pago y cómo calcularlo",
+ desc="El décimo cuarto sueldo 2027 equivale a un salario básico de USD 500. Fechas de pago en Costa y Sierra, período de cálculo y fórmula proporcional para tu empresa.",
+ card="USD 500 en 2027. Costa y Galápagos pagan hasta el 15 de marzo; Sierra y Amazonía hasta el 15 de agosto.",
+ body="""<h2>Cuánto es el décimo cuarto en 2027</h2><p>El décimo cuarto sueldo equivale a un salario básico unificado. Con el SBU de 2027 fijado en <strong>USD 500</strong>, ese es el valor completo para un trabajador que laboró todo el período.</p>
+<h2>Fechas de pago</h2><table class="tbl"><thead><tr><th>Región</th><th>Período de cálculo</th><th>Pago hasta</th></tr></thead><tbody>
+<tr><td>Costa y Galápagos</td><td>1 de marzo de 2026 al 28 de febrero de 2027</td><td>15 de marzo de 2027</td></tr>
+<tr><td>Sierra y Amazonía</td><td>1 de agosto de 2026 al 31 de julio de 2027</td><td>15 de agosto de 2027</td></tr></tbody></table>
+<h2>Cómo calcularlo si no trabajó el período completo</h2><p>Se paga en proporción a los días trabajados: <strong>USD 500 ÷ 360 × días trabajados</strong>. Por ejemplo, un trabajador que ingresó hace 180 días recibe alrededor de USD 250.</p><p>Si el trabajador pidió recibirlo mensualizado, cada mes se le paga la doceava parte: unos USD 41,67.</p>
+<h2>Qué debe hacer la empresa</h2><ul><li>Actualizar la provisión mensual con la nueva base de USD 500.</li><li>Revisar quién cobra mensualizado y quién acumulado.</li><li>Pagar dentro del plazo y registrar el pago ante el Ministerio del Trabajo según el procedimiento vigente.</li></ul>
+<aside class="tip"><span class="eyebrow">Consejo del experto</span><p>Incluye el décimo cuarto en tu flujo de caja de marzo o agosto desde hoy. Con nuestro <a href="/outsourcing-contable-quito/">outsourcing contable</a> la nómina, los décimos y el IESS quedan al día.</p></aside>""",
+ src=[("Primicias: salario básico de USD 500 en 2027", "https://www.primicias.ec/economia/salario-basico-presidente-noboa-consejo-trabajo-salarios-trabajadores-empleadores-137861/"), ("Teleamazonas: cambios en décimos con el SBU 2027", "https://www.teleamazonas.com/actualidad/noticias/economia/salario-basico-2027-cambiara-valor-decimos-fondos-reserva-ecuador-134559/"), ("Ministerio del Trabajo", "https://www.trabajo.gob.ec/")],
+),
+dict(
+ slug="utilidades-2027-calculo-15-por-ciento-plazo",
+ date="2026-12-30", fecha="30 de diciembre de 2026",
+ k="Código del Trabajo · Utilidades",
+ title="Utilidades 2027: cómo se reparte el 15 % y hasta cuándo se paga",
+ desc="Las utilidades del ejercicio 2026 se pagan hasta el 15 de abril de 2027. Cómo se reparte el 15 % entre trabajadores y cargas familiares, y qué provisionar al cierre.",
+ card="10 % en partes iguales y 5 % según cargas familiares. Se paga hasta el 15 de abril y se provisiona al 31 de diciembre.",
+ body="""<h2>La regla general</h2><p>Las empresas con utilidad contable reparten el <strong>15 %</strong> entre sus trabajadores, según el Código del Trabajo:</p><ul><li><strong>10 %</strong> en partes iguales, en proporción al tiempo trabajado en el año.</li><li><strong>5 %</strong> en proporción a las cargas familiares de cada trabajador.</li></ul>
+<h2>Plazo</h2><p>Las utilidades del ejercicio 2026 se pagan <strong>hasta el 15 de abril de 2027</strong>.</p>
+<h2>Ejemplo</h2><p>Una empresa con utilidad contable de USD 120.000 reparte USD 18.000: USD 12.000 por el 10 % y USD 6.000 por el 5 %. Si tiene 10 trabajadores que laboraron todo el año, cada uno recibe USD 1.200 por el 10 %, más su parte del 5 % según sus cargas.</p>
+<h2>Por qué importa en el cierre</h2><p>La participación de trabajadores se registra como provisión al 31 de diciembre y se resta antes de calcular el impuesto a la renta. Si no se provisiona, abril llega con una salida de caja que nadie presupuestó.</p>
+<aside class="tip"><span class="eyebrow">Consejo del experto</span><p>Verifica la utilidad contable antes de la junta. Una <a href="/auditoria-externa-quito/">auditoría externa</a> preventiva evita reliquidar utilidades después del pago.</p></aside>""",
+ src=[("Ministerio del Trabajo", "https://www.trabajo.gob.ec/"), ("Código del Trabajo (Lexis)", "https://www.lexis.com.ec/biblioteca/codigo-trabajo")],
+),
+dict(
  slug="salario-basico-2027-usd-500-que-cambia-empresas",
  date="2026-12-28", fecha="28 de diciembre de 2026",
  k="Ministerio de Trabajo · Nómina",
